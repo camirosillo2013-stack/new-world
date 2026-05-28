@@ -1,2 +1,2 @@
 # new-world
-this repository is for practicing the GitHub flow
+hello ppls i love kevin spencer
